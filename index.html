@@ -5,12 +5,59 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Jantinha do Fabinho — Desde 2020 | Links Oficiais</title>
 
+  <!--
+    ===========================================================================
+    CONFIGURAÇÃO PARA DEPLOY NA VERCEL (SEO, OPEN GRAPH & TWITTER CARD)
+    Substitua "https://SEU-PROJETO.vercel.app" pelo domínio real da sua Vercel.
+
+    Observação importante sobre og:image e twitter:image:
+    Muitos crawlers de WhatsApp, Facebook e redes sociais exigem uma imagem JPG
+    ou PNG hospedada publicamente em HTTPS (ex.: https://SEU-PROJETO.vercel.app/chapeuzinho-og.png)
+    para exibir a miniatura com segurança no compartilhamento do link.
+    Deixe o arquivo /chapeuzinho-og.png na raiz do projeto na Vercel (1200x630 px).
+    ===========================================================================
+  -->
+  <meta
+    name="description"
+    content="Jantinha do Fabinho — Desde 2020. Espetinhos na brasa, jantinhas completas, porções, feijoada aos sábados e bebidas geladas. Acesse nossos links oficiais."
+  />
+
+  <!-- Open Graph (WhatsApp, Facebook, Telegram, LinkedIn) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Jantinha do Fabinho — Desde 2020" />
+  <meta property="og:url" content="https://SEU-PROJETO.vercel.app/links.html" />
+  <meta property="og:title" content="Jantinha do Fabinho — Desde 2020" />
+  <meta
+    property="og:description"
+    content="Espetinhos na brasa, jantinhas completas, porções e bebidas geladas. Peça pelo WhatsApp, veja o cardápio e fale com a gente."
+  />
+  <meta property="og:image" content="https://SEU-PROJETO.vercel.app/chapeuzinho-og.png" />
+  <meta property="og:image:secure_url" content="https://SEU-PROJETO.vercel.app/chapeuzinho-og.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Chapéu de cangaceiro da logo da Jantinha do Fabinho — Desde 2020" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Jantinha do Fabinho — Desde 2020" />
+  <meta
+    name="twitter:description"
+    content="Espetinhos na brasa, jantinhas completas, porções e bebidas geladas. Acesse os links oficiais da Jantinha do Fabinho."
+  />
+  <meta name="twitter:image" content="https://SEU-PROJETO.vercel.app/chapeuzinho-og.png" />
+  <meta name="twitter:image:alt" content="Chapéu de cangaceiro da logo da Jantinha do Fabinho — Desde 2020" />
+
   <!-- Fontes com fallback seguro para fontes do sistema -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
 
-  <!-- CSS único e autossuficiente (sem sobreposições e sem dependência obrigatória de CDN externo) -->
+  <!-- CSS único e autossuficiente (layout em camada única, sem sobreposições) -->
   <style>
     :root {
       --bg-creme: #FBF8F3;
@@ -66,25 +113,46 @@
 
     /* Emblema Circular Superior (Chapéu de Cangaceiro) */
     .emblem-wrap {
-      width: 108px;
-      height: 108px;
+      width: 112px;
+      height: 112px;
       margin: 0 auto 14px;
       border-radius: 9999px;
       background: linear-gradient(145deg, var(--bg-creme), var(--bg-creme-escuro));
       border: 3px solid var(--terracota);
-      box-shadow: 0 12px 24px -8px rgba(43, 27, 18, 0.24), 0 0 0 4px rgba(197, 139, 42, 0.2);
+      box-shadow: 0 12px 24px -8px rgba(43, 27, 18, 0.24), 0 0 0 4px rgba(197, 139, 42, 0.22);
       display: flex;
       align-items: center;
       justify-content: center;
     }
 
     .emblem-wrap svg {
-      width: 82px;
-      height: 62px;
+      width: 84px;
+      height: 64px;
       display: block;
     }
 
-    /* Tipografia do cabeçalho */
+    /* Selo Desde 2020 + Título */
+    .since-pill-row {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 8px;
+    }
+
+    .since-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      background-color: rgba(197, 139, 42, 0.16);
+      border: 1px solid rgba(197, 139, 42, 0.48);
+      color: var(--cafe);
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
     .brand-title {
       font-family: var(--font-display);
       font-weight: 800;
@@ -460,7 +528,7 @@
       border-color: var(--terracota);
     }
 
-    /* Rodapé com cacto mandacaru e aviso legal (+18) */
+    /* Rodapé com cacto mandacaru, aviso legal (+18) e assinatura Dygitalize */
     .bio-footer {
       margin-top: 28px;
       padding-top: 20px;
@@ -506,6 +574,20 @@
       font-size: 0.72rem;
       line-height: 1.45;
       color: var(--cafe-suave);
+    }
+
+    .agency-credit {
+      margin: 14px auto 0;
+      font-size: 0.73rem;
+      font-weight: 600;
+      color: var(--cafe-suave);
+      opacity: 0.88;
+    }
+
+    .agency-credit strong {
+      color: var(--terracota-escuro);
+      font-weight: 800;
+      letter-spacing: 0.02em;
     }
 
     /* Modal de avaliação do Google */
@@ -654,7 +736,7 @@
     <!-- Cabeçalho, emblema de cangaceiro e barra rápida -->
     <header>
       <div class="emblem-wrap" aria-hidden="true">
-        <svg viewBox="0 0 140 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg id="cangaceiro-hat-svg" viewBox="0 0 140 100" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M44 63 C50 76, 90 76, 96 63" fill="#B86B43" stroke="#2B1B12" stroke-width="4" stroke-linecap="round"/>
           <path d="M12 68 C15 24, 55 8, 75 10 C102 12, 126 32, 130 56 C108 58, 96 62, 88 73 C74 86, 48 86, 35 73 C27 66, 20 67, 12 68 Z" fill="#C58B2A" stroke="#2B1B12" stroke-width="4" stroke-linejoin="round"/>
           <path d="M22 57 C28 28, 56 17, 75 18 C96 19, 114 33, 120 49" stroke="#2B1B12" stroke-width="2.5" stroke-linecap="round"/>
@@ -673,8 +755,12 @@
         </svg>
       </div>
 
+      <div class="since-pill-row">
+        <span class="since-pill">Desde 2020</span>
+      </div>
+
       <h1 class="brand-title">JANTINHA DO FABINHO</h1>
-      <p class="brand-subtitle">Desde 2020 • Jantinha, Espetinhos &amp; Sabores do Brasil</p>
+      <p class="brand-subtitle">Espetinhos na brasa, jantinhas completas &amp; sabor de raiz</p>
 
       <div class="status-row">
         <span class="status-badge">
@@ -715,7 +801,7 @@
         </a>
 
         <a
-          href="https://www.google.com/maps/search/?api=1&query=Jantinha+do+Fabinho+Goiania"
+          href="https://www.google.com/maps/search/?api=1&query=Jantinha+do+Fabinho"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Localização no Google Maps"
@@ -784,7 +870,7 @@
         </div>
       </div>
 
-      <!-- 2) Nosso Cardápio Completo -->
+      <!-- 2) Nosso Cardápio Completo (abre em nova aba via GITHUB_PAGES_MENU_URL) -->
       <a
         id="github-pages-menu-link"
         href="https://SEU-USUARIO.github.io/SEU-REPOSITORIO/cardapio.pdf"
@@ -835,7 +921,7 @@
 
       <!-- 4) Como Chegar -->
       <a
-        href="https://www.google.com/maps/search/?api=1&query=Jantinha+do+Fabinho+Goiania"
+        href="https://www.google.com/maps/search/?api=1&query=Jantinha+do+Fabinho"
         target="_blank"
         rel="noopener noreferrer"
         class="link-card"
@@ -878,7 +964,7 @@
         </svg>
       </a>
 
-      <!-- 6) Acordeão de Horários (incluindo Feijoada aos sábados das 11h às 16h) -->
+      <!-- 6) Acordeão de Horários de Funcionamento -->
       <div class="accordion-card">
         <button
           type="button"
@@ -895,7 +981,7 @@
               </svg>
             </span>
             <div>
-              <span class="card-title">Horários</span>
+              <span class="card-title">Horários de Funcionamento</span>
               <span class="card-desc">Jantinha à noite e Feijoada aos sábados (11h às 16h)</span>
             </div>
           </div>
@@ -989,7 +1075,7 @@
       <span>Compartilhar esta página</span>
     </button>
 
-    <!-- Rodapé com cacto mandacaru, contato e aviso legal (+18) -->
+    <!-- Rodapé com cacto mandacaru, aviso legal (+18) e assinatura Dygitalize -->
     <footer class="bio-footer">
       <div class="mandacaru-wrap" aria-hidden="true">
         <svg viewBox="0 0 140 165" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -1010,6 +1096,9 @@
       <p class="footer-meta">Telefone / WhatsApp: +55 62 9225-1852</p>
       <p class="footer-legal">
         +18 • Se beber, não dirija. Venda e consumo de bebidas alcoólicas proibidos para menores de 18 anos.
+      </p>
+      <p class="agency-credit">
+        Desenvolvido por <strong>Dygitalize</strong>
       </p>
     </footer>
   </main>
@@ -1056,13 +1145,172 @@
   <script>
     (function () {
       // =========================================================================
-      // CONFIGURAÇÕES PRINCIPAIS DA PÁGINA DE LINKS
-      // 1) GITHUB_PAGES_MENU_URL: URL do PDF do cardápio (abre em nova aba)
-      // 2) GOOGLE_REVIEW_URL: URL oficial de avaliação no Google
+      // CONFIGURAÇÕES PRINCIPAIS DA PÁGINA DE LINKS (VERCEL + GITHUB PAGES + GOOGLE)
+      // - VERCEL_BASE_URL: substitua por https://SEU-PROJETO.vercel.app
+      // - OG_IMAGE_PATH: /chapeuzinho-og.png na raiz do projeto Vercel (1200x630)
+      // - GITHUB_PAGES_MENU_URL: URL do PDF do cardápio (abre em nova aba)
+      // - GOOGLE_REVIEW_URL: URL oficial de avaliação no Google
       // =========================================================================
+      const VERCEL_BASE_URL = 'https://SEU-PROJETO.vercel.app';
+      const OG_IMAGE_PATH = '/chapeuzinho-og.png';
       const GITHUB_PAGES_MENU_URL = 'https://SEU-USUARIO.github.io/SEU-REPOSITORIO/cardapio.pdf';
       const GOOGLE_REVIEW_URL = 'https://search.google.com/local/writereview?placeid=SEU_PLACE_ID_AQUI';
       const WHATSAPP_PHONE = '+55 62 9225-1852';
+
+      // Sincroniza URLs Open Graph / Twitter com VERCEL_BASE_URL e /chapeuzinho-og.png
+      function syncSocialMetaUrls() {
+        const cleanBase = VERCEL_BASE_URL.replace(/\/+$/, '');
+        const cleanImagePath = OG_IMAGE_PATH.startsWith('/') ? OG_IMAGE_PATH : '/' + OG_IMAGE_PATH;
+        const pageUrl = cleanBase + '/links.html';
+        const imageUrl = cleanBase + cleanImagePath;
+
+        const setMeta = (selector, attrName, value) => {
+          const el = document.querySelector(selector);
+          if (el) el.setAttribute(attrName, value);
+        };
+
+        setMeta('meta[property="og:url"]', 'content', pageUrl);
+        setMeta('meta[property="og:image"]', 'content', imageUrl);
+        setMeta('meta[property="og:image:secure_url"]', 'content', imageUrl);
+        setMeta('meta[name="twitter:image"]', 'content', imageUrl);
+      }
+
+      // Gera PNG 1200x630 em Canvas com fundo creme/pergaminho, borda rústica,
+      // chapéu de cangaceiro da logo e título "Jantinha do Fabinho — Desde 2020"
+      function buildOgPreviewDataUrl() {
+        try {
+          const canvas = document.createElement('canvas');
+          canvas.width = 1200;
+          canvas.height = 630;
+          const ctx = canvas.getContext('2d');
+          if (!ctx) return '';
+
+          // 1. Fundo creme / pergaminho
+          const bgGrad = ctx.createLinearGradient(0, 0, 1200, 630);
+          bgGrad.addColorStop(0, '#FBF8F3');
+          bgGrad.addColorStop(0.6, '#F6EFE2');
+          bgGrad.addColorStop(1, '#EADAC0');
+          ctx.fillStyle = bgGrad;
+          ctx.fillRect(0, 0, 1200, 630);
+
+          // Pontilhado rústico sutil
+          ctx.fillStyle = 'rgba(184, 74, 39, 0.06)';
+          for (let x = 36; x < 1165; x += 32) {
+            for (let y = 36; y < 595; y += 32) {
+              ctx.beginPath();
+              ctx.arc(x, y, 1.5, 0, Math.PI * 2);
+              ctx.fill();
+            }
+          }
+
+          // 2. Bordas rústicas (terracota + dourado queimado)
+          ctx.strokeStyle = '#B84A27';
+          ctx.lineWidth = 8;
+          ctx.strokeRect(32, 32, 1136, 566);
+
+          ctx.strokeStyle = 'rgba(197, 139, 42, 0.65)';
+          ctx.lineWidth = 2.5;
+          ctx.strokeRect(46, 46, 1108, 538);
+
+          // 3. Medalhão circular com o chapéu de cangaceiro da logo
+          const badgeCenterX = 285;
+          const badgeCenterY = 315;
+          const badgeRadius = 148;
+
+          ctx.save();
+          ctx.beginPath();
+          ctx.arc(badgeCenterX, badgeCenterY, badgeRadius, 0, Math.PI * 2);
+          ctx.fillStyle = '#FBF8F3';
+          ctx.fill();
+          ctx.lineWidth = 7;
+          ctx.strokeStyle = '#B84A27';
+          ctx.stroke();
+
+          ctx.beginPath();
+          ctx.arc(badgeCenterX, badgeCenterY, badgeRadius + 9, 0, Math.PI * 2);
+          ctx.lineWidth = 3;
+          ctx.strokeStyle = 'rgba(197, 139, 42, 0.55)';
+          ctx.stroke();
+
+          // Desenha a ilustração vetorial do chapéu de cangaceiro escalada dentro do medalhão
+          const hatSvgEl = document.getElementById('cangaceiro-hat-svg');
+          if (hatSvgEl) {
+            const serializer = new XMLSerializer();
+            const svgString = serializer.serializeToString(hatSvgEl);
+            const svgDataUrl = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgString);
+            const hatImg = new Image();
+            hatImg.onload = function () {
+              // Redesenha o chapéu após carregamento assíncrono do SVG no canvas
+              ctx.save();
+              ctx.beginPath();
+              ctx.arc(badgeCenterX, badgeCenterY, badgeRadius - 6, 0, Math.PI * 2);
+              ctx.clip();
+              ctx.drawImage(hatImg, badgeCenterX - 115, badgeCenterY - 82, 230, 164);
+              ctx.restore();
+            };
+            hatImg.src = svgDataUrl;
+          }
+
+          // Fallback vetorial direto no canvas caso o SVG externo/data URL não dispare imediatamente
+          ctx.translate(badgeCenterX - 105, badgeCenterY - 75);
+          ctx.scale(1.5, 1.5);
+          ctx.fillStyle = '#C58B2A';
+          ctx.strokeStyle = '#2B1B12';
+          ctx.lineWidth = 3.5;
+          ctx.beginPath();
+          ctx.moveTo(12, 68);
+          ctx.bezierCurveTo(15, 24, 55, 8, 75, 10);
+          ctx.bezierCurveTo(102, 12, 126, 32, 130, 56);
+          ctx.lineTo(88, 73);
+          ctx.bezierCurveTo(74, 86, 48, 86, 35, 73);
+          ctx.closePath();
+          ctx.fill();
+          ctx.stroke();
+
+          ctx.fillStyle = '#B84A27';
+          ctx.beginPath();
+          ctx.arc(67, 40, 11, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+          ctx.restore();
+
+          // 4. Tipografia principal à direita: "Jantinha do Fabinho — Desde 2020"
+          ctx.fillStyle = '#B84A27';
+          ctx.font = '800 22px "Plus Jakarta Sans", Arial, sans-serif';
+          ctx.fillText('DESDE 2020 • SABORES DO BRASIL', 475, 195);
+
+          ctx.fillStyle = '#2B1B12';
+          ctx.font = '800 58px "Fraunces", Georgia, serif';
+          ctx.fillText('Jantinha do Fabinho', 475, 272);
+
+          ctx.fillStyle = '#9E3B1C';
+          ctx.font = '700 40px "Fraunces", Georgia, serif';
+          ctx.fillText('— Desde 2020', 475, 328);
+
+          ctx.strokeStyle = 'rgba(197, 139, 42, 0.7)';
+          ctx.lineWidth = 3;
+          ctx.beginPath();
+          ctx.moveTo(475, 358);
+          ctx.lineTo(1080, 358);
+          ctx.stroke();
+
+          ctx.fillStyle = '#4A3225';
+          ctx.font = '600 25px "Plus Jakarta Sans", Arial, sans-serif';
+          ctx.fillText('Espetinhos na brasa • Jantinhas completas', 475, 406);
+          ctx.fillText('Porções, feijoada aos sábados e bebidas geladas', 475, 442);
+
+          ctx.fillStyle = '#2B1B12';
+          ctx.font = '700 21px "Plus Jakarta Sans", Arial, sans-serif';
+          ctx.fillText('WhatsApp +55 62 9225-1852  •  @JANTINHADOFABINHO', 475, 505);
+
+          return canvas.toDataURL('image/png');
+        } catch (err) {
+          return '';
+        }
+      }
+
+      syncSocialMetaUrls();
+      const ogPreviewDataUrl = buildOgPreviewDataUrl();
 
       const menuLinkEl = document.getElementById('github-pages-menu-link');
       if (menuLinkEl && GITHUB_PAGES_MENU_URL) {
@@ -1106,15 +1354,23 @@
         }
       }
 
-      // Copiar número do WhatsApp
+      // Copiar número do WhatsApp com feedback visual
       const copyPhoneBtn = document.getElementById('copy-whatsapp-btn');
       if (copyPhoneBtn) {
         copyPhoneBtn.addEventListener('click', () => {
           copyText(WHATSAPP_PHONE, 'Número +55 62 9225-1852 copiado!');
+          const labelSpan = copyPhoneBtn.querySelector('span');
+          if (labelSpan) {
+            const prevText = labelSpan.textContent;
+            labelSpan.textContent = 'Copiado!';
+            setTimeout(() => {
+              labelSpan.textContent = prevText || 'Copiar número';
+            }, 2000);
+          }
         });
       }
 
-      // Acordeões expansíveis (Horários e Formas de Pagamento)
+      // Acordeões expansíveis (Horários de Funcionamento e Formas de Pagamento)
       document.querySelectorAll('[data-accordion-btn]').forEach((trigger) => {
         trigger.addEventListener('click', () => {
           const isExpanded = trigger.getAttribute('aria-expanded') === 'true';
@@ -1128,12 +1384,12 @@
         });
       });
 
-      // Compartilhar página
+      // Compartilhar página com notificação toast
       document.querySelectorAll('[data-share-trigger]').forEach((btn) => {
         btn.addEventListener('click', async () => {
           const shareData = {
             title: 'Jantinha do Fabinho — Desde 2020',
-            text: 'Acesse os links, cardápio e contato da Jantinha do Fabinho:',
+            text: 'Espetinhos na brasa, jantinhas completas, porções e bebidas geladas. Confira os links oficiais:',
             url: window.location.href
           };
 
@@ -1143,7 +1399,7 @@
               showToast('Página compartilhada!');
               return;
             } catch (err) {
-              // Fallback para copiar link caso o usuário cancele o compartilhamento nativo
+              // Fallback para copiar o link caso o compartilhamento nativo seja cancelado
             }
           }
           copyText(window.location.href, 'Link da página copiado!');
@@ -1180,6 +1436,12 @@
           }
         });
       });
+
+      // Disponibiliza o PNG 1200x630 gerado em canvas caso necessário para preview local
+      window.JantinhaOgPreview = {
+        dataUrl: ogPreviewDataUrl,
+        vercelImagePath: OG_IMAGE_PATH
+      };
     })();
   </script>
 </body>
